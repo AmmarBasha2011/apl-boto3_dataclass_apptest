@@ -1,0 +1,20 @@
+{
+  "name": "boto3_dataclass_apptest",
+  "package": "boto3_dataclass_apptest",
+  "version": "1.0.0",
+  "title": "مكتبة boto3_dataclass_apptest للغة APL",
+  "description": "مكتبة boto3_dataclass_apptest للغة APL. كلمات عربية للغة APL تلف حزمة boto3_dataclass_apptest.",
+  "entry": "boto3_dataclass_apptest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "boto3_dataclass_apptest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "boto3_dataclass_apptest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_apptest"
+}
